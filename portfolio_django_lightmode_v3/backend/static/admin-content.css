@@ -1,0 +1,13 @@
+/* Scope enhancements to content-edit forms; never alter Django permissions or input names. */
+.cms-image-preview { width: 90px; height: 66px; object-fit: contain; background: var(--body-bg); border: 1px solid var(--hairline-color); border-radius: 8px; padding: 3px; }
+.cms-color-swatch { display: inline-block; width: 17px; height: 17px; border: 1px solid var(--hairline-color); border-radius: 5px; vertical-align: middle; margin-inline-end: 5px; }
+.cms-localized-input[dir="rtl"], textarea[dir="rtl"] { text-align: right; line-height: 1.9; }
+.cms-localized-input[dir="ltr"], textarea[dir="ltr"] { text-align: left; line-height: 1.6; }
+.cms-edit-guide { border: 1px solid var(--hairline-color); background: var(--darkened-bg); border-radius: 10px; padding: 15px 18px; margin: 0 0 18px; }
+.cms-edit-guide strong { font-size: 14px; }
+.cms-edit-guide p { margin: 7px 0 0; color: var(--body-quiet-color); }
+.cms-arabic-section h2 { text-align: right; }
+.cms-arabic-section .form-row { direction: rtl; }
+.cms-arabic-section .help { text-align: right; }
+.cms-arabic-section .form-row > div { width: 100%; }
+@media (max-width: 767px) { .cms-image-preview { width: 70px; height: 50px; } }

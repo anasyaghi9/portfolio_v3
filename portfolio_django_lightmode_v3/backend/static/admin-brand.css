@@ -1,0 +1,73 @@
+/* Light, readable branded Django Admin without changing built-in security behavior. */
+:root {
+  --primary: #182b41;
+  --secondary: #243c56;
+  --accent: #e9b865;
+  --primary-fg: #fff;
+  --header-bg: #182b41;
+  --header-color: #fff;
+  --header-link-color: #fff;
+  --selected-row: #f1f5f9;
+  --link-fg: #205d91;
+  --link-hover-color: #143c63;
+  --button-bg: #244767;
+  --button-hover-bg: #182b41;
+  --default-button-bg: #244767;
+  --default-button-hover-bg: #182b41;
+}
+.portfolio-admin-brand { display: flex; gap: 13px; align-items: center; font-weight: 700; font-size: 20px; }
+.portfolio-admin-brand small { display: block; font-size: 11px; font-weight: 500; color: #d3e2ef; margin-top: 4px; letter-spacing: .03em; }
+.portfolio-admin-mark { font-size: 12px; padding: 9px 10px; border: 1px solid #718299; border-radius: 9px; letter-spacing: .11em; }
+#header { padding: 15px 26px; min-height: 66px; }
+#site-name { margin: 0; }
+.module { border-radius: 8px; overflow: hidden; }
+.module h2, .module caption { font-weight: 700; }
+.button, input[type=submit], input[type=button] { border-radius: 5px; }
+@media (max-width: 767px) { #header { padding: 12px; } .portfolio-admin-brand { font-size: 15px; } }
+.portfolio-dash-intro h2 { font-size: 19px; margin: 0 0 6px; color: #1f2937; }
+.portfolio-dash-intro h2 span { font-size: 13px; color: #65758a; font-weight: 500; margin-inline-start: 12px; }
+.portfolio-dash-intro p { color: #64748b; margin: 0 0 18px; }
+.portfolio-metrics { display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 12px; margin-bottom: 24px; }
+.portfolio-metric { background: var(--body-bg); border: 1px solid var(--hairline-color); border-radius: 9px; padding: 18px 17px; }
+.portfolio-metric strong { font-size: 30px; line-height: 1; display: block; color: var(--body-fg); margin-bottom: 10px; }
+.portfolio-metric span { font-size: 12px; color: var(--body-quiet-color); }
+
+/* Dashboard: neutral admin UI; respects Django's light and dark theme variables. */
+.cms-admin-home { max-width: 1500px; }
+.cms-home-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 18px; padding: 25px 26px; border: 1px solid var(--hairline-color); border-radius: 13px; background: var(--body-bg); margin-bottom: 18px; }
+.cms-eyebrow { letter-spacing: .10em; font-size: 11px; font-weight: 700; color: var(--body-quiet-color); margin: 0 0 9px; }
+.cms-home-head h1 { color: var(--body-fg); font-size: 25px; margin: 0 0 10px; }
+.cms-home-head p:not(.cms-eyebrow) { color: var(--body-quiet-color); margin: 0; }
+.cms-head-links { display: flex; gap: 12px; flex-wrap: wrap; }
+.cms-head-links a { display: inline-flex; padding: 10px 13px; border-radius: 7px; border: 1px solid var(--hairline-color); font-weight: 600; }
+.cms-head-links .cms-visit-link { background: var(--button-bg); color: white; }
+.cms-alert { padding: 15px; border: 1px solid var(--hairline-color); background: var(--darkened-bg); margin-bottom: 16px; border-radius: 8px; }
+.cms-summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; margin-bottom: 24px; }
+.cms-summary-tile { background: var(--body-bg); border: 1px solid var(--hairline-color); border-radius: 10px; padding: 16px 19px; min-height: 94px; display: flex; flex-direction: column; gap: 6px; }
+.cms-summary-tile span { font-size: 13px; color: var(--body-quiet-color); }
+.cms-summary-tile strong { font-size: 29px; line-height: 1.2; color: var(--body-fg); }
+.cms-summary-tile small, .cms-summary-tile a { font-size: 12px; }
+.cms-summary-tip strong { font-size: 22px; }
+.cms-admin-grid { display: grid; grid-template-columns: minmax(0, 2.4fr) minmax(235px, 1fr); gap: 21px; align-items: start; }
+.cms-admin-main h2, .cms-admin-aside h2 { font-size: 17px; color: var(--body-fg); margin-bottom: 15px; }
+.cms-admin-main h2 span, .cms-shortcut-group h3 span { font-weight: 400; font-size: 12px; color: var(--body-quiet-color); margin-inline-start: 8px; }
+.cms-shortcut-group { margin-bottom: 22px; }
+.cms-shortcut-group h3 { font-size: 15px; color: var(--body-fg); margin: 0 0 10px; padding: 0; }
+.cms-shortcut-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.cms-shortcut { position: relative; display: flex; gap: 6px; flex-direction: column; padding: 17px 36px 16px 16px; border-radius: 9px; background: var(--body-bg); border: 1px solid var(--hairline-color); text-decoration: none !important; min-height: 55px; }
+.cms-shortcut:hover, .cms-shortcut:focus-visible { border-color: var(--link-fg); background: var(--darkened-bg); }
+.cms-shortcut strong { font-size: 14px; color: var(--body-fg); }
+.cms-shortcut small { color: var(--body-quiet-color); font-size: 12px; }
+.cms-shortcut-arrow { position: absolute; right: 16px; top: 17px; color: var(--body-quiet-color); }
+.cms-aside-panel { background: var(--body-bg); border: 1px solid var(--hairline-color); padding: 19px; border-radius: 10px; margin-bottom: 14px; }
+.cms-aside-panel h2 { margin: 0 0 14px; }
+.cms-aside-panel ol { padding-inline-start: 19px; line-height: 2.1; margin: 0; }
+.cms-aside-panel p { font-size: 12px; color: var(--body-quiet-color); margin: 12px 0 0; }
+.cms-messages { margin: 0 0 12px; padding: 0; list-style: none; }
+.cms-messages li { border-bottom: 1px solid var(--hairline-color); }
+.cms-messages a { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; }
+.cms-messages span { white-space: nowrap; color: var(--body-quiet-color); font-size: 11px; }
+@media (max-width: 1050px) { .cms-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cms-admin-grid { grid-template-columns: 1fr; } }
+@media (max-width: 630px) { .cms-home-head { padding: 15px; } .cms-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cms-shortcut-grid { grid-template-columns: 1fr; } .cms-summary-tile { padding: 12px; } .cms-home-head h1 { font-size: 21px; } }
+
+.cms-admin-home { direction: rtl; text-align: right; }

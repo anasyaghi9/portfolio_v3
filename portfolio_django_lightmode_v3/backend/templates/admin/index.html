@@ -1,0 +1,87 @@
+{% extends "admin/base_site.html" %}
+{% load i18n %}
+{% block coltype %}colM{% endblock %}
+{% block bodyclass %}{{ block.super }} dashboard{% endblock %}
+{% block breadcrumbs %}{% endblock %}
+{% block content %}
+<div class="cms-admin-home">
+  <section class="cms-home-head" aria-label="لوحة التحكم">
+    <div>
+      <p class="cms-eyebrow">PORTFOLIO CONTENT MANAGEMENT</p>
+      <h1>لوحة إدارة البورتفوليو</h1>
+      <p>إدارة المحتوى والمشاريع باللغتين العربية والإنجليزية، دون تعديل ملفات React.</p>
+    </div>
+    <div class="cms-head-links">
+      <a class="cms-visit-link" href="{{ portfolio_public_url }}" target="_blank" rel="noopener noreferrer">عرض الموقع ↗</a>
+      <a href="{% url 'portfolio-content' %}" target="_blank" rel="noopener noreferrer">فحص API ↗</a>
+    </div>
+  </section>
+
+  {% if portfolio_is_seeded == False %}
+    <div class="cms-alert" role="alert"><strong>المحتوى غير مهيأ.</strong> شغّل <code>python manage.py seed_portfolio</code> بعد تنفيذ migrations لأول مرة.</div>
+  {% endif %}
+
+  {% if portfolio_testimonials_are_samples %}
+    <div class="cms-alert" role="note"><strong>تنبيه: الآراء ما زالت تجريبية.</strong> لا تُلغِ علامة SAMPLE إلا بعد إضافة شهادات حقيقية ومؤكدة.</div>
+  {% endif %}
+
+  <section class="cms-summary" aria-label="إحصائيات المحتوى">
+    {% if portfolio_show_projects %}
+    <div class="cms-summary-tile"><span>المشاريع المنشورة</span><strong>{{ portfolio_projects.published }}</strong><small>{{ portfolio_projects.hidden }} مخفية</small></div>
+    {% endif %}
+    {% if portfolio_show_services %}
+    <div class="cms-summary-tile"><span>الخدمات المنشورة</span><strong>{{ portfolio_services }}</strong><small>قسم الخدمات</small></div>
+    {% endif %}
+    {% if portfolio_show_messages %}
+    <div class="cms-summary-tile"><span>الرسائل غير المقروءة</span><strong>{{ portfolio_unread }}</strong><a href="{{ portfolio_message_url }}?is_read__exact=0">فتح صندوق الرسائل</a></div>
+    {% endif %}
+    <div class="cms-summary-tile cms-summary-tip"><span>طريقة العمل</span><strong>AR / EN</strong><small>احفظ التغيير ثم حدّث صفحة الموقع</small></div>
+  </section>
+
+  <div class="cms-admin-grid">
+    <div class="cms-admin-main">
+      <h2>إدارة الأقسام <span>Manage content</span></h2>
+      {% for group in portfolio_groups %}
+        <section class="cms-shortcut-group" aria-label="{{ group.name_ar }}">
+          <h3>{{ group.name_ar }} <span>{{ group.name_en }}</span></h3>
+          <div class="cms-shortcut-grid">
+          {% for shortcut in group.links %}
+            <a class="cms-shortcut" href="{{ shortcut.url }}">
+              <strong>{{ shortcut.name }}</strong>
+              <small>{{ shortcut.description }}</small>
+              <span class="cms-shortcut-arrow" aria-hidden="true">←</span>
+            </a>
+          {% endfor %}
+          </div>
+        </section>
+      {% empty %}
+        <p>لا توجد أقسام متاحة لحسابك حاليًا. تحقق من صلاحيات المستخدم.</p>
+      {% endfor %}
+    </div>
+    <aside class="cms-admin-aside" aria-label="مساعدة سريعة">
+      <section class="cms-aside-panel">
+        <h2>خطوات سريعة</h2>
+        <ol>
+          <li>اختر القسم المطلوب من القائمة.</li>
+          <li>أضف أو عدّل المحتوى بالعربية والإنجليزية.</li>
+          <li>استخدم رقم الترتيب وحدد إن كان العنصر منشورًا.</li>
+          <li>اضغط حفظ، ثم حدّث الصفحة العامة.</li>
+        </ol>
+        <p>تظل الواجهة العامة بتصميم React الحالي؛ التحكم هنا بالمحتوى والصور وظهور الأقسام.</p>
+        {% if perms.auth.view_user %}<p><a href="{% url 'admin:auth_user_changelist' %}">إدارة مستخدمي اللوحة وصلاحياتهم ←</a></p>{% endif %}
+      </section>
+      {% if portfolio_recent %}
+      <section class="cms-aside-panel">
+        <h2>رسائل تحتاج متابعة</h2>
+        <ul class="cms-messages">
+        {% for msg in portfolio_recent %}
+          <li><a href="{% url 'admin:content_contactmessage_change' msg.pk %}"><strong>{{ msg.name }}</strong><span>{{ msg.received_at|date:"Y-m-d H:i" }}</span></a></li>
+        {% endfor %}
+        </ul>
+        <a href="{{ portfolio_message_url }}?is_read__exact=0">جميع الرسائل غير المقروءة</a>
+      </section>
+      {% endif %}
+    </aside>
+  </div>
+</div>
+{% endblock %}

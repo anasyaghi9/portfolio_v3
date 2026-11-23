@@ -1,0 +1,9 @@
+{% extends "admin/change_form.html" %}
+{% block content %}
+<div class="cms-edit-guide" role="note">
+  <strong>دليل التحرير السريع | Quick editing guide</strong>
+  <p dir="rtl">عدّل المحتوى بالعربي والإنجليزي، ثم اضغط «حفظ». ترتيب العناصر يبدأ من 0. بإمكانك إخفاء العنصر دون حذفه بإلغاء «Published». قد تحتاج لتحديث صفحة البورتفوليو لرؤية التغيير.</p>
+  <p>Save to publish immediately on the API. Use "Published" to hide content without deleting it. Uploaded media takes precedence over default artwork.</p>
+</div>
+{{ block.super }}
+{% endblock %}

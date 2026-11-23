@@ -1,0 +1,37 @@
+V3 updated or added files relative to V2
+
+CHANGELOG_V3.md
+README_AR.md
+backend/content/admin.py
+backend/content/fixtures/portfolio_seed.json
+backend/content/management/commands/sync_ui_labels.py
+backend/content/migrations/0003_light_theme_and_tool_color.py
+backend/content/models.py
+backend/content/tests.py
+backend/content/views.py
+frontend/.env.example
+frontend/README.md
+frontend/index.html
+frontend/package.json
+frontend/public/images/anas-sm.webp
+frontend/public/images/anas.webp
+frontend/src/App.jsx
+frontend/src/components/Contact.jsx
+frontend/src/components/Globe.jsx
+frontend/src/components/Navbar.jsx
+frontend/src/components/Skills.jsx
+frontend/src/components/icons.jsx
+frontend/src/data/content.js
+frontend/src/data/remote.js
+frontend/src/i18n/ui.js
+frontend/src/styles/anim.css
+frontend/src/styles/base.css
+frontend/src/styles/contact.css
+frontend/src/styles/hero.css
+frontend/src/styles/projects.css
+frontend/src/styles/sections.css
+frontend/src/styles/tokens.css
+frontend/src/theme/ThemeContext.jsx
+frontend/tests/cms-compat.test.mjs
+
+Removed files: none

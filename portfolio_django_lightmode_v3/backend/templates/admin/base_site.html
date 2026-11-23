@@ -1,0 +1,13 @@
+{% extends "admin/base.html" %}
+{% load static %}
+{% block title %}{{ title }} | Portfolio Content Manager{% endblock %}
+{% block extrahead %}
+  {{ block.super }}
+  <link rel="stylesheet" href="{% static 'admin-brand.css' %}">
+{% endblock %}
+{% block branding %}
+  <a class="portfolio-admin-brand" href="{% url 'admin:index' %}" style="text-decoration:none; color:inherit">
+    <span class="portfolio-admin-mark">CMS</span>
+    <span>Portfolio Manager <small>إدارة محتوى البورتفوليو</small></span>
+  </a>
+{% endblock %}
