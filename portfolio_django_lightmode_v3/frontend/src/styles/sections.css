@@ -3,12 +3,13 @@
   display: grid;
   grid-template-columns: 368px minmax(0, 1fr);
   gap: 56px;
-  align-items: start;
+  /* stretch so the photo runs the full height of the text column beside it */
+  align-items: stretch;
 }
 .about__photo {
   position: relative;
   width: 100%;
-  aspect-ratio: 1.38;
+  min-height: 420px;
 }
 .about__frame {
   position: absolute;
@@ -614,6 +615,8 @@
   }
   .about__photo {
     max-width: 520px;
+    min-height: 0;
+    aspect-ratio: 1.38;
   }
   .testi {
     display: flex;
