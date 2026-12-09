@@ -168,6 +168,7 @@ export const skillGroups = [
 export const projects = [
   {
     slug: 'ticketing',
+    image: '/images/projects/ticketing.webp',
     status: 'completed',
     featured: true,
     thumb: 'ticketing',
@@ -219,6 +220,7 @@ export const projects = [
   },
   {
     slug: 'mini-social-network',
+    image: '/images/projects/mini-social-network.webp',
     status: 'completed',
     featured: true,
     thumb: 'social',
@@ -260,6 +262,7 @@ export const projects = [
   },
   {
     slug: 'meals-rater-api',
+    image: '/images/projects/meals-rater-api.webp',
     status: 'completed',
     featured: true,
     thumb: 'meals',
@@ -299,6 +302,7 @@ export const projects = [
   },
   {
     slug: 'little-lemon',
+    image: '/images/projects/little-lemon.webp',
     status: 'completed',
     featured: false,
     thumb: 'lemon',
@@ -334,6 +338,7 @@ export const projects = [
   },
   {
     slug: 'django-celery-background-tasks',
+    image: '/images/projects/django-celery-background-tasks.webp',
     status: 'completed',
     featured: false,
     thumb: 'generic',
@@ -369,6 +374,7 @@ export const projects = [
   },
   {
     slug: 'django-todo-gunicorn-nginx',
+    image: '/images/projects/django-todo-gunicorn-nginx.webp',
     status: 'completed',
     featured: false,
     thumb: 'generic',
