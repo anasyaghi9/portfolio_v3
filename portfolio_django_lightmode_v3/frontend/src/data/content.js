@@ -332,6 +332,76 @@ export const projects = [
     demo: '',
     note: null,
   },
+  {
+    slug: 'django-celery-background-tasks',
+    status: 'completed',
+    featured: false,
+    thumb: 'generic',
+    title: { en: 'Django + Celery: Background Tasks', ar: 'Django + Celery: المهام الخلفية' },
+    short: {
+      en: 'Django project using Celery and Redis for asynchronous background tasks and scheduled emails.',
+      ar: 'مشروع Django يستخدم Celery وRedis لتنفيذ المهام الخلفية غير المتزامنة والبريد المجدول.',
+    },
+    overview: {
+      en: "A Django project showing how to integrate Celery and Redis to handle asynchronous tasks and scheduled operations, offloading slow work from Django's request-response cycle so the app stays responsive and ready to scale.",
+      ar: 'مشروع Django يوضّح دمج Celery وRedis لمعالجة المهام غير المتزامنة والعمليات المجدولة، بنقل الأعمال البطيئة خارج دورة الطلب والاستجابة في Django ليبقى التطبيق سريع الاستجابة وقابلاً للتوسع.',
+    },
+    features: {
+      en: [
+        'Django dispatches tasks to a Redis broker',
+        'Celery workers pick up and execute tasks, such as sending emails',
+        'Celery Beat schedules periodic tasks through the same broker',
+        'Slow work moved out of the request-response cycle',
+      ],
+      ar: [
+        'يرسل Django المهام إلى وسيط Redis',
+        'عمّال Celery يلتقطون المهام وينفّذونها، مثل إرسال البريد الإلكتروني',
+        'يجدول Celery Beat المهام الدورية عبر الوسيط نفسه',
+        'نقل الأعمال البطيئة خارج دورة الطلب والاستجابة',
+      ],
+    },
+    challenge: null,
+    stack: ['Python', 'Django', 'Celery', 'Redis'],
+    tags: ['Django', 'Celery', 'Redis'],
+    github: 'https://github.com/anasyaghi9/django-celery-rides',
+    demo: '',
+    note: null,
+  },
+  {
+    slug: 'django-todo-gunicorn-nginx',
+    status: 'completed',
+    featured: false,
+    thumb: 'generic',
+    title: { en: 'Django Todo List: Gunicorn + Nginx', ar: 'قائمة مهام Django: Gunicorn + Nginx' },
+    short: {
+      en: 'Django todo app deployed with Gunicorn as the app server and Nginx as a reverse proxy.',
+      ar: 'تطبيق قائمة مهام بـDjango منشور باستخدام Gunicorn كخادم تطبيق وNginx كوسيط عكسي.',
+    },
+    overview: {
+      en: 'A Todo List web app built with Python and Django, deployed with a production-oriented setup: Gunicorn runs the app with multiple workers and Nginx forwards incoming HTTP requests to it.',
+      ar: 'تطبيق ويب لقائمة المهام مبني بـPython وDjango، ومنشور بإعداد قريب من الإنتاج: يشغّل Gunicorn التطبيق بعدة عمّال ويمرّر Nginx طلبات HTTP الواردة إليه.',
+    },
+    features: {
+      en: [
+        'Request flow: Browser → Nginx (port 8080) → Gunicorn (port 8000) → Django',
+        'Gunicorn running the Django app with multiple workers',
+        'Nginx configured as a reverse proxy',
+        'Deployed and tested on Linux',
+      ],
+      ar: [
+        'مسار الطلب: المتصفح ← Nginx (المنفذ 8080) ← Gunicorn (المنفذ 8000) ← Django',
+        'تشغيل تطبيق Django عبر Gunicorn بعدة عمّال',
+        'إعداد Nginx كوسيط عكسي',
+        'نشر واختبار على Linux',
+      ],
+    },
+    challenge: null,
+    stack: ['Python', 'Django', 'Gunicorn', 'Nginx', 'Linux'],
+    tags: ['Django', 'Gunicorn', 'Nginx'],
+    github: 'https://github.com/anasyaghi9/django-todo-list',
+    demo: '',
+    note: null,
+  },
 ];
 
 /** Experience timeline. verify: exact dates, official names and responsibilities. */
