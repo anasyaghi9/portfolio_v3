@@ -417,6 +417,7 @@
   color: var(--muted);
 }
 .tl-text {
+  white-space: pre-line;
   font-size: 14px;
   line-height: 1.7;
   color: var(--muted);
