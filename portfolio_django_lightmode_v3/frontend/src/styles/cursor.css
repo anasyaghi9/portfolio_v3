@@ -1,0 +1,49 @@
+/* ================= CUSTOM CURSOR ================= */
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1000;
+  opacity: 0;
+}
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  background: var(--lime);
+  /* thin halo so it stays visible over accent-coloured buttons */
+  box-shadow: 0 0 0 1.5px var(--bg);
+}
+.cursor-ring {
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  border: 1.5px solid var(--lime);
+  box-shadow: 0 0 0 1px var(--bg), inset 0 0 0 1px var(--bg);
+  transition: scale 0.2s, opacity 0.2s;
+}
+.cursor-ring.is-active {
+  scale: 1.7;
+}
+.has-cursor,
+.has-cursor * {
+  cursor: none !important;
+}
+.has-cursor .cursor-dot,
+.has-cursor .cursor-ring {
+  opacity: 1;
+}
+.has-cursor.cursor-text input,
+.has-cursor.cursor-text textarea {
+  cursor: text !important;
+}
+.has-cursor.cursor-text select {
+  cursor: pointer !important;
+}
+.has-cursor.cursor-text .cursor-dot,
+.has-cursor.cursor-text .cursor-ring {
+  opacity: 0;
+}
