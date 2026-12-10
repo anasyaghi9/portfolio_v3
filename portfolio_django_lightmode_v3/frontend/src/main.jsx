@@ -13,7 +13,11 @@ import './styles/hero.css';
 import './styles/sections.css';
 import './styles/projects.css';
 import './styles/contact.css';
+import './styles/cursor.css';
 import App from './App.jsx';
+import { initCursor } from './cursor';
+
+initCursor();
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
