@@ -37,7 +37,7 @@ export default function About() {
               srcSet={!profile.photoUrl || profile.photoUrl === "/images/anas.webp" ? "./images/anas-sm.webp 600w, ./images/anas.webp 1200w" : undefined}
               sizes="(max-width: 900px) 90vw, 700px"
               width="1200"
-              height="869"
+              height="1310"
               alt={`${t(profile.fullName)}`}
               loading="lazy"
               decoding="async"
