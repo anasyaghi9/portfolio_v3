@@ -168,7 +168,7 @@ export const skillGroups = [
 export const projects = [
   {
     slug: 'ticketing',
-    image: '/images/projects/ticketing.webp',
+    image: '/images/projects/ticketing-live.webp',
     status: 'completed',
     featured: true,
     thumb: 'ticketing',
@@ -212,7 +212,7 @@ export const projects = [
     stack: ['Python', 'Django 5.2', 'DRF', 'PostgreSQL', 'Redis', 'Celery', 'Docker Compose', 'SimpleJWT', 'drf-spectacular', 'pytest'],
     tags: ['Django', 'DRF', 'PostgreSQL', 'Redis'],
     github: 'https://github.com/anasyaghi9/ticketing',
-    demo: '',
+    demo: 'https://anas-ticketing.pages.dev',
     note: {
       en: 'Payments run against a simulated gateway; no live payment provider is connected.',
       ar: 'تعمل المدفوعات عبر بوابة محاكاة؛ لا يوجد مزوّد دفع حقيقي متصل.',
